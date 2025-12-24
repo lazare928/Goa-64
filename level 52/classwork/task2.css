@@ -1,0 +1,44 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+}
+
+.parent {
+    width: 300px;
+    height: 300px;
+    background-color: blue;
+    position: relative;
+}
+
+.child {
+    width: 50px;
+    height: 50px;
+    background-color: #f5a623;
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+
+    animation-name: orbit;
+    animation-duration: 5s;
+    animation-timing-function: cubic-bezier(0.68, -0.55, 0.27, 1.55);
+    animation-delay: 1s;
+    animation-iteration-count: infinite;
+    animation-fill-mode: forwards;
+    animation-play-state: running;
+}
+
+.parent:hover .child {
+    animation-play-state: paused;
+}
+@keyframes orbit {
+    0% {
+    transform: rotate(0deg) translateX(150px) rotate(0deg);
+    }
+    100% {
+    transform: rotate(360deg) translateX(150px) rotate}
+    }

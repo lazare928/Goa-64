@@ -1,0 +1,35 @@
+<html>
+<head>
+    <title>CSS სელექტორების პრიორიტეტი</title>
+    <style>
+        p {
+            color: blue;
+        }
+
+        /* კლასი */
+        .my-paragraph {
+            color: green;
+        }
+
+        /* ID  */
+        #important-paragraph {
+            color: orange;
+        }
+
+        /* Inline სტილი */
+        /* მაგალითად: <p style="color: orange;"> */
+
+        /* !important — ყველაზე მაღალი პრიორიტეტი */
+        p {
+            color: red !important;
+        }
+    </style>
+</head>
+<body>
+
+    <p id="important-paragraph" class="my-paragraph" style="color: purple;">
+        ეს პარაგრაფი
+    </p>
+
+</body>
+</html>

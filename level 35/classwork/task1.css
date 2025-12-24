@@ -1,0 +1,32 @@
+#p1 {
+    text-align: center;
+    color: green;
+    text-decoration: dashed red line-through
+}
+
+#p2 {
+    text-align: center;
+    color: purple;
+    text-decoration: dotted lightblue overline
+}
+
+#p3 {
+    text-align: right;
+    color: blueviolet;
+    text-decoration: wavy greenyellow underline
+}
+
+h1 {
+    text-align: center;
+    color: cadetblue;
+    text-shadow: 4px 4px 7px;
+    text-transform: uppercase;
+}
+
+
+
+/*text-transform - კუთვნილება გამოიყენება ტექსტის კაპიტალიზაციის სამართავად
+აქვს მნიშვნელობები: lowercase - ყველა სიმბოლოს აპატარავებს*\
+
+text-shadow - კუთვნილება რომლის მეშვეობითაც ვმართავთ ტექტის ჩრდილს
+

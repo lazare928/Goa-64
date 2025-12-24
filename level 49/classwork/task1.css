@@ -1,0 +1,45 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(to right, gray, red);
+    margin: 0;
+    font-family: sans-serif;
+}
+
+.transform-box {
+    width: 200px;
+    height: 200px;
+    background-color: yellowgreen;
+    border: 5px solid gray;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+
+    color: blue;
+    font-size: 20px;
+    font-weight: bold;
+    transition: transform 0.6s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+
+.transform-box:hover {
+    transform: 
+    translate(20px, -20px)
+    rotate(15deg)
+    scale(1.1)
+    skew(5deg, 3deg);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+}
+
+
+.transform-box:active {
+    transform: 
+    translate(-10px, 10px)
+    rotate(-10deg)
+    scale(0.95)
+    skew(-5deg, -3deg);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+}

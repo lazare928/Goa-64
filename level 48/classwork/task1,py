@@ -1,0 +1,11 @@
+def set_password(password):
+    
+    if len(password) < 6:
+        raise Exception("პაროლი მოკლეა მინიმუმ 6 სიმბოლო.")
+    print("პაროლი დაყენდა")
+
+set_password("kkkk")  
+set_password("abc")   
+
+
+#raise-misi daxmarebit shegvidzlia nebismier etapze gavacherot shesruleba

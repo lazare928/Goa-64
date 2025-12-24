@@ -1,0 +1,52 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-areas:
+    "header  header  header"
+    "aside1  main    aside2"
+    "footer  footer  footer";
+    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-rows: auto 1fr auto;
+    height: 100vh;
+    gap: 10px;
+    padding: 10px;
+}
+
+.header {
+    grid-area: header;
+    background-color: skyblue;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.aside1 {
+    grid-area: aside1;
+    background-color: greenyellow;
+    padding: 20px;
+}
+
+.main {
+    grid-area: auto;
+    background-color: red;
+    padding: 20px;
+    border: 1px solid white;
+}
+
+.aside2 {
+    grid-area: aside2;
+    background-color: gainsboro;
+    padding: 20px;
+}
+
+.footer {
+    grid-area: footer;
+    background-color: white;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}

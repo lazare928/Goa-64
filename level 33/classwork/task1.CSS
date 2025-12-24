@@ -1,0 +1,36 @@
+
+/* RGB ფერები განიმარტება : rgb(წითელი, მწვანე, ლურჯი), სადაც თითოეული 0-დან 255-მდე მერყეობს */
+
+#red {
+    color: rgb(255, 27, 9)
+}
+
+#blue {
+    color: rgb(6, 0, 255)
+}
+
+#green {
+    color: rgb(0, 0, 0)
+}
+
+#purple {
+    color: purple;
+}
+
+#orange {
+    color: orange;
+}
+
+#yellow {
+    color: yellow;
+}
+
+#black {
+    color: black;
+}
+
+
+
+
+
+

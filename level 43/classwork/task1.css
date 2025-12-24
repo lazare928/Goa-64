@@ -1,0 +1,25 @@
+*/
+   #1. Content – შიგთავსი
+   2. Padding – შიგთავსსა და ზღვარს შორის სივრცე
+   3. Border – ელემენტის ზღვარი
+
+*/
+
+#box1 {
+    width: 200px;
+    background-color: lightblue;
+    border: 3px solid blue;
+  
+    padding: 20px; 
+    margin: 50px;  
+  }
+  
+  #box2 {
+    width: 200px;
+    background-color: greenyellow;
+    border: 2px solid red;
+  
+    padding: 20px;
+    margin: 50px;
+  }
+  
